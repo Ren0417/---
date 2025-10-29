@@ -1,0 +1,21 @@
+{
+  "hotkeys": {
+    "scroll_up": "f1",
+    "scroll_down": "f2",
+    "multi_scroll_up": "alt+1",
+    "multi_scroll_down": "alt+2"
+  },
+  "scrolling": {
+    "single_step": 3,
+    "multi_step": 9,
+    "scroll_delay": 50
+  },
+  "applications": {
+    "blacklist": [],
+    "custom_settings": {}
+  },
+  "ui": {
+    "show_notifications": true,
+    "minimize_to_tray": true
+  }
+}
